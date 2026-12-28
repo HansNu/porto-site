@@ -33,14 +33,12 @@ export const nav = [
 
 export const hero: {
   name: string
-  shortName: string
   tagline: string
   intro: string
   primary: SiteLink
   secondary: SiteLink
 } = {
   name: 'Hilkia Hans Nugraha',
-  shortName: 'Han', // used in the nav bar
   tagline: 'Backend and DevOps engineer, Jakarta',
   intro:
     'I build backend services in Go and Node, and run them with Docker, PostgreSQL and GitHub Actions. I work in IT support today and am learning Terraform, Kubernetes and AWS.',

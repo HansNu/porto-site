@@ -6,7 +6,7 @@ export function Contact() {
   const ref = useReveal<HTMLDivElement>()
 
   return (
-    <section id="contact" aria-labelledby="contact-title" className="wrap pb-section">
+    <section id="contact" aria-labelledby="contact-title" className="wrap scroll-mt-16 pb-section">
       <div
         ref={ref}
         className="rounded-card border border-accent-2 bg-linear-to-br from-accent-2/25 to-surface to-60% px-6 py-14 md:px-14 md:py-24"

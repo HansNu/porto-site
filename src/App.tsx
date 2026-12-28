@@ -32,10 +32,13 @@ export function App() {
         <section
           id="experience"
           aria-label="Experience and skills"
-          className="wrap grid gap-16 border-t border-line py-section lg:grid-cols-2 lg:gap-20"
+          className="wrap @container border-t border-line py-section"
         >
-          <Experience />
-          <Skills />
+          {/* Two columns when this section is wide enough, whatever the screen size. */}
+          <div className="grid gap-16 @4xl:grid-cols-2 @4xl:gap-20">
+            <Experience />
+            <Skills />
+          </div>
         </section>
         <Contact />
       </main>

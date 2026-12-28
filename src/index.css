@@ -49,6 +49,10 @@
 
   --radius-card: 10px;
   --spacing-section: clamp(5rem, 12vw, 9rem);
+
+  /* The dial stays on screen from this width up. Below it, a Menu button opens it. */
+  --breakpoint-dial: 87.5rem;
+  --spacing-dial: 20rem; /* room kept free for the dial */
 }
 
 @layer base {
@@ -60,10 +64,6 @@
   h2,
   h3 {
     @apply font-serif font-normal text-balance;
-  }
-
-  section {
-    scroll-margin-top: 4rem; /* keeps headings clear of the sticky nav */
   }
 
   :focus-visible {
@@ -78,9 +78,19 @@
   }
 }
 
+/* The page behind an open menu stays put. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
 @utility wrap {
-  width: min(100% - 2.5rem, 1120px);
+  width: min(100% - 2 * clamp(1.25rem, 3vw, 3rem), 1120px);
   margin-inline: auto;
+
+  /* Same space on both sides, so the page stays centered and clear of the dial. */
+  @variant dial {
+    width: min(100% - 2 * var(--spacing-dial), 1120px);
+  }
 }
 
 /* Added by useReveal, only when motion is allowed. */

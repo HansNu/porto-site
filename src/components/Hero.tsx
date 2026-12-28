@@ -3,8 +3,8 @@ import { LinkOrTodo } from './LinkOrTodo'
 
 export function Hero() {
   return (
-    <section id="home" aria-labelledby="hero-title" className="border-b border-line">
-      <div className="wrap py-section">
+    <section id="home" aria-labelledby="hero-title">
+      <div className="wrap border-b border-line py-section">
         <h1 id="hero-title" className="text-h1">
           {hero.name}{' '}
           <span className="block max-w-[8em] text-muted">{hero.tagline}</span>

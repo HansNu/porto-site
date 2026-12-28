@@ -2,8 +2,8 @@ import { hero, nav } from '../content'
 
 export function Footer() {
   return (
-    <footer className="border-t border-line">
-      <div className="wrap flex flex-col gap-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+    <footer>
+      <div className="wrap flex flex-col border-t border-line gap-4 pt-8 pb-28 text-sm text-muted sm:flex-row sm:items-center sm:justify-between dial:pb-8">
         <nav aria-label="Footer">
           <ul className="flex flex-wrap gap-x-6">
             {nav.map((item) => (
